@@ -166,16 +166,16 @@ Paste deployed Vercel URL here
 
 ## Author
 
-Muhammad Akif Naveed
+Laraib Khalid
 
 LinkedIn:
-[https://www.linkedin.com/in/akif-naveed-malik30](https://www.linkedin.com/in/akif-naveed-malik30)
+[https://www.linkedin.com/in/laraib-khalid149](https://www.linkedin.com/in/laraib-khalid149)
 
 GitHub:
-[https://github.com/AkifNaveed12](https://github.com/AkifNaveed12)
+[https://github.com/Laraibkhalid111](https://github.com/Laraibkhalid111)
 
 Portfolio:
-[https://portfolio-muhammad-akif-naveed.vercel.app/](https://portfolio-muhammad-akif-naveed.vercel.app/)
+[https://laraibkhalid.lovable.app](https://laraibkhalid.lovable.app)
 
 Email:
-[hello.akifnaveed@gmail.com](mailto:hello.akifnaveed@gmail.com)
+[Laraibkhalid1010@gmail.com](Laraibkhalid1010@gmail.com)
