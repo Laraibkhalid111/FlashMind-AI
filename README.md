@@ -156,11 +156,6 @@ Including:
 
 ---
 
-## Deployment
-
-Deployed Application:
-
-Paste deployed Vercel URL here
 
 ---
 
